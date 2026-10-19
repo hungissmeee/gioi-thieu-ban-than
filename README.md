@@ -10,7 +10,7 @@ Xin chào! Mình là một lập trình viên/người yêu thích công nghệ.
 - Đọc sách về kỹ thuật và phát triển bản thân
 - Thưởng thức cà phê vào mỗi buổi sáng
 - Chơi game chiến thuật và giải đố
-- ✈Đi du lịch và trải nghiệm văn hóa mới
+- Đi du lịch và trải nghiệm văn hóa mới
 
 ## Thông tin liên hệ
 - **Email:** [ybhung07@gmail.com](mailto:ybhung07@gmail.com)
